@@ -5,3 +5,6 @@
 @media(max-width:600px){header,main,footer{width:calc(100% - 36px)}header{align-items:flex-start;flex-direction:column;gap:12px;padding:20px 0 12px}header nav{gap:16px}header nav a,.theme-toggle{display:inline-flex;align-items:center;min-height:44px}.theme-toggle{padding:3px 9px}main{padding-top:28px}h1{font-size:33px}.lead{font-size:22px}.feature{padding:20px 0}.feature h3{font-size:26px}.section-heading{margin-top:28px}footer{flex-direction:column}.plain-list span{display:block;margin-left:0}th,td{padding:10px;min-width:130px}.comparison{grid-template-columns:1fr}.comparison>div+div{border-left:0;border-top:1px solid var(--strong-line);padding:20px 0 0}.diagram{padding:20px}.flow{grid-template-columns:1fr}.narrative-flow{grid-template-columns:1fr 1fr}.toc{padding:20px}.toc ol{padding-left:20px}caption{max-width:calc(100vw - 36px)}.table-scroll::before{content:'Scroll table to see all columns.';display:block;font:12px/1.6 system-ui,sans-serif;color:var(--muted);margin:0 0 10px}}
 .link-row{display:flex;flex-wrap:wrap;gap:6px 20px;font:14px/1.7 system-ui,sans-serif}.section-heading+.plain-list{margin-top:0}.plain-list li>a{font-size:20px;line-height:1.45}
 main>section:last-child .feature{border-bottom:0}
+
+.chart-scroll{overflow-x:auto}
+.chart-scroll svg{display:block;min-width:720px;height:auto}

@@ -1,0 +1,12 @@
+{
+  "title": "DeepSeek V4.1 Flash 1214: what it compresses and what it doesn\u2019t",
+  "description": "The encoder-decoder split, 890-byte KV token and Engram tables behind DeepSeek\u2019s December Flash checkpoint, with its benchmark tables, Pareto charts and the benchmaxxing criticism.",
+  "date": "2026-12-14",
+  "tags": [
+    "model-analysis",
+    "inference",
+    "benchmarks"
+  ],
+  "slug": "deepseek-v4-1-flash-1214",
+  "body": "deepseek-v4-1-flash-1214.html"
+}
